@@ -1,0 +1,19 @@
+# Adatok (ultrahangos képek, maszkok, betegszintű táblázatok) – nem kerülnek a repóba
+Final/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Szerkesztők
+.vscode/
+.idea/
